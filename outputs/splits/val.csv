@@ -1,0 +1,85 @@
+id_incidente,texto_incidente,categoria,prioridad,ciudad,canal
+INC-0358,Incidente tienda: Cliente pide reversar la compra porque recibió un producto defecto visible. Requerimos orientación.,devolucion_cliente,media,Pereira,mesa_servicio
+INC-0555,Incidente tienda: Hay una luminaria dañada en la zona de cajas. Requerimos orientación.,mantenimiento_tienda,baja,Manizales,correo
+INC-0320,Incidente tienda: Hay una solicitud de reembolso por compra de leche entera realizada ayer. Favor apoyar.,devolucion_cliente,baja,Bucaramanga,chat
+INC-0509,Se reporta que Se reporta fuga de agua cerca de cafetería; requiere revisión.,mantenimiento_tienda,media,Manizales,correo
+INC-0242,Incidente tienda: Se requiere orientación para devolución de leche entera dentro del plazo.,devolucion_cliente,media,Barranquilla,formulario
+INC-0450,Incidente tienda: El precio de chocolate en góndola es diferente al registrado en POS. Requerimos orientación.,promocion_precio,alta,Cali,formulario
+INC-0113,"Buen día, Necesitamos revisar el stock de yogur; se agotó durante el cierre anterior. Requerimos orientación.",inventario_agotado,media,Manizales,formulario
+INC-0160,Por favor revisar: El POS se reinicia al intentar cobrar y tenemos fila en la tienda. Gracias.,falla_pos,alta,Manizales,correo
+INC-0511,Por favor revisar: Se reporta fuga de agua cerca de refrigerados; requiere revisión. Gracias.,mantenimiento_tienda,media,Cali,chat
+INC-0321,Necesitamos autorizar cambio de bebida gaseosa; el cliente indica producto vencido. Requerimos orientación.,devolucion_cliente,baja,Cartagena,correo
+INC-0581,Incidente tienda: El refrigerador de entrada emite una alarma y no mantiene temperatura. Favor apoyar.,mantenimiento_tienda,alta,Manizales,formulario
+INC-0293,"Buen día, Cliente solicita devolución de detergente por producto vencido y presenta factura. Gracias.",devolucion_cliente,media,Cali,chat
+INC-0308,Incidente tienda: Cliente solicita devolución de bebida gaseosa por empaque dañado y presenta factura. Esto está afectando la operación.,devolucion_cliente,baja,Pereira,mesa_servicio
+INC-0448,Cupón de descuento para galletas aparece vigente pero el sistema lo rechaza. Favor apoyar.,promocion_precio,media,Bucaramanga,correo
+INC-0007,El inventario de leche entera aparece en cero y hay clientes preguntando por el producto. Favor apoyar.,inventario_agotado,alta,Bucaramanga,mesa_servicio
+INC-0526,Se reporta que Se reporta fuga de agua cerca de refrigerados; requiere revisión. Favor apoyar.,mantenimiento_tienda,baja,Manizales,formulario
+INC-0600,"Buen día, El refrigerador de cafetería emite una alarma y no mantiene temperatura.",mantenimiento_tienda,baja,Barranquilla,correo
+INC-0228,"Buen día, La caja 4 no permite finalizar pagos con tarjeta débito. Requerimos orientación.",falla_pos,alta,Manizales,formulario
+INC-0485,Incidente tienda: Hay una luminaria dañada en la zona de refrigerados. Favor apoyar.,mantenimiento_tienda,alta,Pereira,correo
+INC-0019,Necesitamos revisar el stock de detergente; se agotó durante el fin de semana. Gracias.,inventario_agotado,alta,Medellín,mesa_servicio
+INC-0486,El aire acondicionado del local dejó de funcionar desde desde ayer.,mantenimiento_tienda,media,Bogotá,correo
+INC-0399,Hay inconsistencia entre el precio promocional y el valor cobrado de pan tajado. Favor apoyar.,promocion_precio,alta,Cartagena,mesa_servicio
+INC-0471,"Buen día, Hay inconsistencia entre el precio promocional y el valor cobrado de papas fritas. Favor apoyar.",promocion_precio,media,Cartagena,correo
+INC-0384,Incidente tienda: El precio de pan tajado en góndola es diferente al registrado en POS. Gracias.,promocion_precio,media,Pereira,formulario
+INC-0206,Se reporta que No podemos emitir factura desde la terminal 7.,falla_pos,alta,Cali,correo
+INC-0478,Por favor revisar: Cupón de descuento para leche entera aparece vigente pero el sistema lo rechaza. Esto está afectando la operación.,promocion_precio,alta,Cartagena,formulario
+INC-0001,"Buen día, No tenemos agua 600 ml en la estantería desde desde las 6:00 y el sistema muestra unidades disponibles. Requerimos orientación.",inventario_agotado,media,Medellín,mesa_servicio
+INC-0460,La promoción de agua 600 ml no se aplica en caja aunque aparece en el aviso. Favor apoyar.,promocion_precio,media,Bucaramanga,mesa_servicio
+INC-0406,Hay inconsistencia entre el precio promocional y el valor cobrado de papas fritas.,promocion_precio,alta,Bucaramanga,chat
+INC-0150,Se reporta que La terminal de pago rechaza todas las transacciones desde hace una hora. Requerimos orientación.,falla_pos,alta,Bogotá,chat
+INC-0322,Se requiere orientación para devolución de bebida gaseosa dentro del plazo.,devolucion_cliente,baja,Medellín,mesa_servicio
+INC-0541,"Buen día, El aire acondicionado del local dejó de funcionar desde desde las 6:00. Esto está afectando la operación.",mantenimiento_tienda,media,Barranquilla,chat
+INC-0042,Se reporta que La tienda reporta agotado de chocolate; necesitamos reposición urgente. Esto está afectando la operación.,inventario_agotado,alta,Bogotá,mesa_servicio
+INC-0465,Incidente tienda: La promoción de café molido no se aplica en caja aunque aparece en el aviso. Gracias.,promocion_precio,media,Manizales,chat
+INC-0371,Se reporta que Cupón de descuento para chocolate aparece vigente pero el sistema lo rechaza.,promocion_precio,alta,Pereira,chat
+INC-0377,"Buen día, La promoción de papas fritas no se aplica en caja aunque aparece en el aviso.",promocion_precio,alta,Bogotá,formulario
+INC-0251,"Buen día, Cliente solicita devolución de papas fritas por referencia equivocada y presenta factura.",devolucion_cliente,media,Barranquilla,correo
+INC-0192,Incidente tienda: No podemos emitir factura desde la terminal 2.,falla_pos,alta,Pereira,formulario
+INC-0149,"Buen día, La caja 6 no permite finalizar pagos con código QR. Favor apoyar.",falla_pos,alta,Bucaramanga,formulario
+INC-0495,Por favor revisar: La puerta automática presenta fallas al abrir y cerrar. Esto está afectando la operación.,mantenimiento_tienda,alta,Medellín,formulario
+INC-0325,Cliente solicita devolución de yogur por producto vencido y presenta factura. Gracias.,devolucion_cliente,baja,Manizales,mesa_servicio
+INC-0153,El lector de código de barras de la caja 7 dejó de responder. Esto está afectando la operación.,falla_pos,alta,Cartagena,formulario
+INC-0274,Se requiere orientación para devolución de pan tajado dentro del plazo. Esto está afectando la operación.,devolucion_cliente,baja,Barranquilla,formulario
+INC-0103,Incidente tienda: La tienda reporta agotado de leche entera; necesitamos reposición urgente. Favor apoyar.,inventario_agotado,alta,Manizales,mesa_servicio
+INC-0040,Se reporta que No tenemos galletas en la estantería desde hace una hora y el sistema muestra unidades disponibles. Favor apoyar.,inventario_agotado,alta,Manizales,chat
+INC-0218,Se reporta que La terminal de pago rechaza todas las transacciones desde desde las 6:00. Requerimos orientación.,falla_pos,alta,Bucaramanga,formulario
+INC-0225,El POS se reinicia al intentar cobrar y tenemos fila en la tienda. Gracias.,falla_pos,media,Manizales,formulario
+INC-0139,Por favor revisar: No podemos emitir factura desde la terminal 8.,falla_pos,alta,Bogotá,chat
+INC-0493,Se reporta que Hay una luminaria dañada en la zona de bodega. Requerimos orientación.,mantenimiento_tienda,baja,Pereira,chat
+INC-0554,Incidente tienda: La puerta automática presenta fallas al abrir y cerrar. Esto está afectando la operación.,mantenimiento_tienda,media,Cali,chat
+INC-0033,Necesitamos revisar el stock de pan tajado; se agotó durante el fin de semana. Esto está afectando la operación.,inventario_agotado,alta,Bucaramanga,formulario
+INC-0559,Se reporta que La puerta automática presenta fallas al abrir y cerrar. Gracias.,mantenimiento_tienda,alta,Barranquilla,chat
+INC-0175,Por favor revisar: El POS se reinicia al intentar cobrar y tenemos fila en la tienda.,falla_pos,alta,Bogotá,correo
+INC-0047,"Buen día, No tenemos café molido en la estantería desde desde las 6:00 y el sistema muestra unidades disponibles.",inventario_agotado,alta,Cartagena,mesa_servicio
+INC-0330,Se reporta que Cliente pide reversar la compra porque recibió un producto inconformidad con el producto. Esto está afectando la operación.,devolucion_cliente,media,Bucaramanga,formulario
+INC-0097,Se reporta que La tienda reporta agotado de chocolate; necesitamos reposición urgente. Gracias.,inventario_agotado,alta,Manizales,correo
+INC-0043,Por favor revisar: Faltan unidades de detergente en sala de ventas aunque bodega indica existencia. Esto está afectando la operación.,inventario_agotado,media,Cartagena,formulario
+INC-0100,"Buen día, La tienda reporta agotado de café molido; necesitamos reposición urgente. Esto está afectando la operación.",inventario_agotado,alta,Pereira,formulario
+INC-0237,"Buen día, No podemos emitir factura desde la terminal 1. Favor apoyar.",falla_pos,alta,Cartagena,mesa_servicio
+INC-0467,Incidente tienda: Hay inconsistencia entre el precio promocional y el valor cobrado de leche entera. Esto está afectando la operación.,promocion_precio,media,Barranquilla,mesa_servicio
+INC-0091,El inventario de galletas aparece en cero y hay clientes preguntando por el producto. Requerimos orientación.,inventario_agotado,alta,Pereira,formulario
+INC-0052,Por favor revisar: El inventario de agua 600 ml aparece en cero y hay clientes preguntando por el producto. Favor apoyar.,inventario_agotado,alta,Manizales,mesa_servicio
+INC-0301,Hay una solicitud de reembolso por compra de papas fritas realizada ayer. Requerimos orientación.,devolucion_cliente,baja,Cartagena,correo
+INC-0039,"Buen día, La tienda reporta agotado de detergente; necesitamos reposición urgente. Gracias.",inventario_agotado,media,Cali,formulario
+INC-0148,Por favor revisar: El POS se reinicia al intentar cobrar y tenemos fila en la tienda. Favor apoyar.,falla_pos,alta,Cali,correo
+INC-0432,"Buen día, La promoción de papas fritas no se aplica en caja aunque aparece en el aviso. Esto está afectando la operación.",promocion_precio,alta,Pereira,formulario
+INC-0249,Por favor revisar: Necesitamos autorizar cambio de pan tajado; el cliente indica defecto visible. Favor apoyar.,devolucion_cliente,baja,Bucaramanga,mesa_servicio
+INC-0452,Por favor revisar: Clientes reclaman porque la oferta de galletas no se refleja al pagar. Favor apoyar.,promocion_precio,alta,Barranquilla,formulario
+INC-0459,"Buen día, Cupón de descuento para galletas aparece vigente pero el sistema lo rechaza.",promocion_precio,media,Manizales,formulario
+INC-0247,Necesitamos autorizar cambio de papas fritas; el cliente indica referencia equivocada. Requerimos orientación.,devolucion_cliente,baja,Medellín,correo
+INC-0397,Por favor revisar: El precio de bebida gaseosa en góndola es diferente al registrado en POS.,promocion_precio,media,Pereira,mesa_servicio
+INC-0172,"Buen día, No podemos emitir factura desde la terminal 5. Gracias.",falla_pos,alta,Cali,formulario
+INC-0107,Faltan unidades de yogur en sala de ventas aunque bodega indica existencia. Requerimos orientación.,inventario_agotado,alta,Bogotá,chat
+INC-0339,Se reporta que Se requiere orientación para devolución de yogur dentro del plazo. Requerimos orientación.,devolucion_cliente,media,Cali,formulario
+INC-0596,Se reporta fuga de agua cerca de bodega; requiere revisión. Gracias.,mantenimiento_tienda,media,Bogotá,correo
+INC-0096,Incidente tienda: Necesitamos revisar el stock de detergente; se agotó durante la hora pico. Requerimos orientación.,inventario_agotado,alta,Pereira,correo
+INC-0422,Por favor revisar: Cupón de descuento para pan tajado aparece vigente pero el sistema lo rechaza. Esto está afectando la operación.,promocion_precio,media,Medellín,correo
+INC-0122,Incidente tienda: La caja 3 no permite finalizar pagos con código QR.,falla_pos,alta,Cartagena,correo
+INC-0488,"Buen día, El aire acondicionado del local dejó de funcionar desde esta mañana. Favor apoyar.",mantenimiento_tienda,media,Barranquilla,formulario
+INC-0279,Se requiere orientación para devolución de chocolate dentro del plazo.,devolucion_cliente,baja,Bucaramanga,mesa_servicio
+INC-0109,Se reporta que No tenemos papas fritas en la estantería desde desde las 6:00 y el sistema muestra unidades disponibles. Gracias.,inventario_agotado,alta,Barranquilla,chat
+INC-0328,Incidente tienda: Cliente solicita devolución de papas fritas por defecto visible y presenta factura. Favor apoyar.,devolucion_cliente,media,Bucaramanga,correo
+INC-0158,La terminal de pago rechaza todas las transacciones desde esta mañana.,falla_pos,alta,Bucaramanga,chat
+INC-0309,Incidente tienda: Cliente pide reversar la compra porque recibió un producto empaque dañado. Gracias.,devolucion_cliente,baja,Medellín,correo

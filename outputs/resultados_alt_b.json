@@ -1,0 +1,18 @@
+{
+  "modelo_base": "dccuchile/bert-base-spanish-wwm-cased",
+  "metodo_ajuste": "fine-tuning completo (todas las capas entrenables), cabeza de clasificacion nueva de 5 clases",
+  "max_length_tokens": 64,
+  "epochs": 4,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "dispositivo": "cpu",
+  "gpu_nombre": null,
+  "gpu_vram_gb": null,
+  "fp16": false,
+  "torch_version": "2.13.0+cpu",
+  "tiempo_entrenamiento_segundos": 299.5863507000031,
+  "val_accuracy": 1.0,
+  "val_f1_macro": 1.0,
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0
+}

@@ -1,0 +1,17 @@
+{
+  "representacion": "TF-IDF, max_features=3000, vocabulario_real=188",
+  "arquitectura": "Dense(128, relu) -> Dense(64, relu) -> Dropout(0.3) -> Dense(5, softmax)",
+  "epochs_configurados": 30,
+  "epochs_ejecutados": 30,
+  "batch_size": 16,
+  "early_stopping": "monitor=val_loss, patience=3, restore_best_weights=True",
+  "procesador": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "dispositivos_tf": [
+    "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+  ],
+  "tiempo_entrenamiento_segundos": 5.5829816000768915,
+  "val_accuracy": 1.0,
+  "val_f1_macro": 1.0,
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0
+}
