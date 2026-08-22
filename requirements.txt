@@ -1,0 +1,16 @@
+# Lab 3 RetailGo - dependencias del proyecto
+# Instalacion: ver README.md (PyTorch se instala aparte por el indice especial de Windows).
+
+# --- Datos y preparacion (src/data_prep.py) ---
+pandas==3.0.5
+numpy==2.5.2
+scikit-learn==1.9.0
+openpyxl==3.1.5
+
+# --- Alternativa A: TF-IDF + red densa (src/train_alt_a.py) ---
+tensorflow==2.21.0
+
+# --- Alternativa B: fine-tuning BETO (src/train_alt_b.py) ---
+# torch NO va aca: se instala con el indice de PyTorch, ver README.md
+transformers==5.15.1
+accelerate==1.14.0
